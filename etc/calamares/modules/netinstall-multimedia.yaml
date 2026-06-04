@@ -1,0 +1,46 @@
+- name: "Audio software"
+  description: "Primarily audio software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - amberol
+    - ardour
+    - audacity
+    - cava
+    - elisa
+    - juk
+    - lollypop
+    - rhythmbox
+    - sayonara-player
+    - shortwave
+    - soundconverter
+    - spotify
+    - tauon-music-box
+    - tenacity
+- name: "Video software"
+  description: "Primarily video software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - celluloid
+    - clapper
+    - freetube
+    - guvcview
+    - handbrake
+    - juk
+    - kazam
+    - kdenlive
+    - kodi
+    - kodi-addons
+    - obs-studio
+    - makemkv
+    - mpc
+    - mpd
+    - mpv
+    - peek
+    - smplayer
+    - vlc

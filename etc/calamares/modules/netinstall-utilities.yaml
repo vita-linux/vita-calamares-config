@@ -1,0 +1,37 @@
+- name: "Utilities for Timeshift and BTRFS"
+  description: "Utility software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - timeshift
+    - timeshift-autosnap
+- name: "Utilities for IOS"
+  description: "Utility software IOS"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - ifuse
+    - shairport-sync
+- name: "Application installers or launchers"
+  description: "Application installers or launchers"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - albert
+    - bauh
+    - flatpak
+    - gnome-software
+    - octopi
+    - pacui
+    - rate-mirrors
+    - snapd
+    - synapse
+    - topgrade
+    - trizen
+    - ulauncher

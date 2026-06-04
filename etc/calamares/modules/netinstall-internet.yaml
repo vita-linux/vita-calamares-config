@@ -1,0 +1,68 @@
+- name: "Browsers"
+  description: "Browsers"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - brave-bin
+    - chromium
+    - chromium-widevine
+    - falkon
+    - firefox
+    - floorp-bin
+    - google-chrome
+    - icecat
+    - librewolf-bin
+    - netsurf
+    - opera
+    - qutebrowser
+    - tor-browser
+- name: "Downloaders"
+  description: "Downloaders"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - aria2
+    - deluge
+    - filezilla
+    - fragments
+    - freedownloadmanager
+    - ktorrent
+    - persepolis
+    - qbittorrent
+    - transmission-gtk
+    - xdman_gtk
+- name: "Cloud software"
+  description: "Cloud software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - dropbox
+    - insync
+    - megasync-bin
+    - nextcloud-client
+- name: "Mail clients"
+  description: "Mail clients"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - evolution
+    - geary
+    - thunderbird
+- name: "VPN software"
+  description: "VPN Software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - mullvad-vpn
+    - proton-vpn-gtk-app
+    - nordvpn-bin

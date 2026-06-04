@@ -1,0 +1,14 @@
+- name: "Communication"
+  description: "Communication software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - element-desktop
+    - discord
+    - signal-desktop
+    - slack-desktop
+    - telegram-desktop
+    - wire-desktop
+    - zoom

@@ -1,0 +1,25 @@
+- name: "Development"
+  description: "Development software"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - arduino
+    - bluefish
+    - code
+    - codeblocks
+    - emacs
+    - geany
+    - geany-plugins
+    - glade
+    - kdevelop
+    - kde-dev-utils
+    - lapce
+    - micro
+    - openscad
+    - qt5-tools
+    - qtcreator
+    - sublime-text-4
+    - visual-studio-code-bin
+    - vscodium

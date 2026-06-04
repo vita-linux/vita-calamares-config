@@ -1,0 +1,14 @@
+- name: "Accessories"
+  description: "Accessories"
+  critical: false
+  hidden: false
+  selected: false
+  expanded: true
+  packages:
+    - font-manager
+    - galculator
+    - flameshot
+    - nomacs
+    - pdfarranger
+    - plank
+    - variety
