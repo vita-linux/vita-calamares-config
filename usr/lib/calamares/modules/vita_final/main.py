@@ -160,7 +160,7 @@ def run():
     #     for grub_file in grub_defaults:
     #         remove_path(os.path.join(target_root, "etc/default", grub_file))
 
-    # --- Xray virtual machine check ---
+    # --- Vita virtual machine check ---
     libcalamares.utils.debug("##############################################")
     libcalamares.utils.debug("Removing virtual machine packages")
     libcalamares.utils.debug("##############################################\n")
@@ -248,21 +248,21 @@ def run():
     # except subprocess.CalledProcessError as e:
     #     libcalamares.utils.warning(f"Failed to remove xfce4-artwork: {e}")
 
-    # --- Remove xray-calamares-config package ---
+    # --- Remove vita-calamares-config package ---
     libcalamares.utils.debug("##############################################")
-    libcalamares.utils.debug("Removing xray-calamares-config package")
+    libcalamares.utils.debug("Removing vita-calamares-config package")
     libcalamares.utils.debug("##############################################\n")
 
     try:
         subprocess.run(
-            ["chroot", target_root, "pacman", "-R", "--noconfirm", "xray-calamares-config"],
+            ["chroot", target_root, "pacman", "-R", "--noconfirm", "vita-calamares-config"],
             check=True
         )
     except subprocess.CalledProcessError as e:
-        libcalamares.utils.warning(f"Failed to remove xray-calamares-config: {e}")
+        libcalamares.utils.warning(f"Failed to remove vita-calamares-config: {e}")
 
     libcalamares.utils.debug("##############################################")
-    libcalamares.utils.debug("End xray_final module")
+    libcalamares.utils.debug("End vita_final module")
     libcalamares.utils.debug("##############################################\n")
 
     return None

@@ -87,6 +87,26 @@ QListView {
     background-color: #202328;
 }
 
+QListView::item:selected {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QListView::item:selected:active {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QListView::item:selected:!active {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QListView::item:hover {
+    background-color: #353945;
+    color: #ffffff;
+}
+
 QPushButton {
     font: 16px;
     color: #d7d7d7;
@@ -109,16 +129,38 @@ QTreeView {
     background-color: #202328;
 }
 
+QTreeView::item:selected {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QTreeView::item:selected:active {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QTreeView::item:selected:!active {
+    background-color: #58B2D7;
+    color: #ffffff;
+}
+
+QTreeView::item:hover {
+    background-color: #353945;
+    color: #ffffff;
+}
+
 #layoutSelector {
     font: 16px;
     color: #d7d7d7;
-    selection-background-color: #1c1f24;
+    selection-background-color: #58B2D7;
+    selection-color: #ffffff;
 }
 
 #variantSelector {
     font: 16px;
     color: #d7d7d7;
-    selection-background-color: #1c1f24;
+    selection-background-color: #58B2D7;
+    selection-color: #ffffff;
 }
 
 #scrollAreaWidgetContents {

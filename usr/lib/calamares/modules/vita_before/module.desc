@@ -1,4 +1,4 @@
-name: "xray_final"
+name: "vita_before"
 type: "job"
 interface: "python"
 script: "main.py"

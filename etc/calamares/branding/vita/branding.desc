@@ -1,12 +1,12 @@
 ---
-componentName:  xray
+componentName:  vita
 
 welcomeStyleCalamares:   false
 
 welcomeExpandingLogo:   true
 
 windowExpanding:    noexpand
-windowSize: 1280px,720px
+windowSize: 1480px,920px
 windowPlacement: center
 
 # sidebar: qml,top
@@ -15,16 +15,16 @@ navigation: widget
 
 
 strings:
-    productName:         Xray_OS
-    shortProductName:    Xray_OS
-#    version:             19.01
-#    shortVersion:        19.01
-    versionedName:       Xray_OS
-    shortVersionedName:  Xray_OS
-    bootloaderEntryName: Xray_OS
-    productUrl:          https://xray-os.github.io/xray_os-website/
-    supportUrl:          https://xray-os.github.io/xray_os-website/get-started.html
-    releaseNotesUrl:     https://sourceforge.net/projects/xray-os/
+    productName:         Vita-OS
+    shortProductName:    Vita-OS
+#    version:             1.02
+#    shortVersion:        1.02
+    versionedName:       Vita-OS
+    shortVersionedName:  Vita-OS
+    bootloaderEntryName: Vita-OS
+    productUrl:          https://sourceforge.net/projects/vita-os/
+    supportUrl:          https://github.com/vita-linux/vita-os/issues
+    releaseNotesUrl:     https://github.com/vita-linux/vita-os
 
 
 uploadServer :
