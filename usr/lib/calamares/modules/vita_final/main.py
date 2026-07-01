@@ -99,22 +99,27 @@ def run():
 
 
     # --- Bluetooth improvements ---
+    bt_conf = os.path.join(target_root, "etc/bluetooth/main.conf")
     if detect_x11_session(target_root):
         libcalamares.utils.debug("#################################")
         libcalamares.utils.debug("Bluetooth")
         libcalamares.utils.debug("#################################\n")
 
-        bt_conf = os.path.join(target_root, "etc/bluetooth/main.conf")
-        pa_conf = os.path.join(target_root, "etc/pulse/default.pa")
         libcalamares.utils.debug("Enabling AutoEnable=true in bluetooth config")
-        subprocess.run(["sed", "-i", "s|#AutoEnable=true|AutoEnable=true|g", bt_conf],
+        subprocess.run(["sed", "-i", "s|#AutoEnable=false|AutoEnable=true|g", bt_conf],
             check=False)
-        libcalamares.utils.debug("Appending module-switch-on-connect to default.pa")
+
+    # --- PulseAudio Bluetooth improvements ---
+    pa_conf = os.path.join(target_root, "etc/pulse/default.pa")
+    if os.path.exists(pa_conf):
+        libcalamares.utils.debug("PulseAudio detected. Appending module-switch-on-connect to default.pa")
         try:
             with open(pa_conf, "a") as pa:
                 pa.write("\nload-module module-switch-on-connect\n")
         except Exception as e:
-            libcalamares.utils.warning(f"Failed to append to default.pa: {e}")
+                libcalamares.utils.warning(f"Failed to append to default.pa: {e}")
+    else:
+        libcalamares.utils.debug("PulseAudio configuration not found. Skipping default.pa modification")
 
     # --- Cleanup original files ---
     libcalamares.utils.debug("#################################")
